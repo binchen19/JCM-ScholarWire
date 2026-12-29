@@ -7,6 +7,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "test": "node --test",
+    "collect": "node scripts/collect.js",
+    "check:feeds": "node scripts/check-feeds.js",
     "preview": "vite preview"
   },
   "dependencies": {

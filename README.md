@@ -1,56 +1,52 @@
 # JCM ScholarWire
 
-A research tracker for journalism, communication, and media scholars. Auto-collects newly published articles from top journals and tracks conference deadlines and calls for papers.
+[ScholarWire](https://jcm-scholar-wire.vercel.app/) is a reading tracker for journalism, communication and media research.
 
-**Live site:** [JCM ScholarWire App](https://jcm-scholar-wire.vercel.app/)
+## Reading workflow
 
-## Features
+- **This week** shows articles discovered in the last seven Hong Kong calendar days. The edition selector also offers twelve weekly windows ending on Mondays. Late deposits appear when first discovered. On the initial import, publication dates place older papers in earlier weeks.
+- **All articles** searches the archive by title, author, journal or DOI. Filter by date and journal, review unread results, and save articles.
+- **Reading list** keeps bookmarks and reading history on this device. Export the current selection as an RIS file for Zotero. The file contains basic citation metadata and links.
+- **Journals** shows last successful checks, distinct archived records, and counts by source. Source counts overlap. Open the publisher link to investigate gaps.
+- **Opportunities** brings together the conference calendar and calls for papers. Dates are manually maintained. Verify deadlines and time zones with the organizers.
 
-- **Article Feed** — Automatically fetches recent publications from 8 target journals via the [OpenAlex API](https://openalex.org/) (free, no key required). Search by title, author, or topic. Filter by journal and time range.
-- **Journal Management** — Add or remove journals using their ISSN. Supports both print and online ISSNs for maximum coverage.
-- **Conference Tracker** — Pre-loaded with 9 major conferences (ICA, AEJMC, NCA, APSA, MPSA, ICWSM, IC2S2, SM+Society, IJPP) including submission deadlines, dates, and locations. Add your own conferences anytime.
-- **CFP Tracker** — Manually track special issue calls, workshop CFPs, fellowships, and other submission opportunities with deadlines.
+A missing open-access label means the status is unknown or the article is closed. Correction badges use common title prefixes. Some editorials and notices may still appear.
 
-## Default Journals
+## Collection
 
-| Journal | Publisher |
-|---|---|
-| Journal of Communication | Oxford University Press |
-| Political Communication | Taylor & Francis |
-| International Journal of Press/Politics | SAGE |
-| Digital Journalism | Taylor & Francis |
-| New Media & Society | SAGE |
-| Information, Communication & Society | Taylor & Francis |
-| Journal of Computer-Mediated Communication | Oxford University Press |
-| Social Media + Society | SAGE |
+The GitHub Actions workflow in `.github/workflows/collect.yml` runs on main at 23:17 UTC (07:17 Hong Kong time the next day), on pushes to main after checks, or by manual dispatch. Schedule times are approximate. The preview branch runs the checks and a live trial without writing the archive.
 
-## Tech Stack
+The scheduled job covers eight default journals in `src/journals.js` and checks [Crossref online publication dates](https://www.crossref.org/documentation/retrieve-metadata/rest-api/rest-api-filters/), [OpenAlex](https://help.openalex.org/api/paging/) and supplementary publisher feeds in `scripts/rss.py`. It imports 90 days initially, rechecks 30 days daily and widens the window after missed runs. RSS coverage depends on the publisher and may include only the current issue. A blocked or incomplete feed is reported separately. OpenAlex supplies open-access status. Matching DOIs use the Crossref online date where available.
 
-- **Frontend:** React + Vite
-- **Data:** OpenAlex API (free, open-access scholarly metadata)
-- **Hosting:** Vercel (free tier)
-- **Storage:** Browser localStorage (your data stays on your device)
+Only public metadata and collection status are published to `archive.json` on the dedicated `scholarwire-data` branch. The branch retains previous versions. No external database credentials are required. Each run restores the archive before merging records. If both principal sources fail everywhere the existing snapshot is left intact. Check the Actions log and Journals tab for coverage failures.
 
-## Getting Started
-```bash
-git clone https://github.com/binchen19/JCM-ScholarWire.git
-cd JCM-ScholarWire
-npm install
+The browser merges the shared snapshot into IndexedDB. **Refresh** checks the two principal sources directly. The browser also checks missing, incomplete or stale coverage and custom journals on visits. To include additional titles in unattended checks, add them to the default list in the repository. Changes in the web interface are private to that browser. The original journal and v8 calendar storage keys are preserved. Clearing site data removes personal entries and reading history.
+
+## Development
+
+Use Node 24, npm, and Python 3.10+ (standard library only). The static application runs on React and Vite. In development, the browser looks for the snapshot generated by `npm run collect` under `public/`. A missing snapshot triggers direct checks.
+
+```sh
+npm ci
+npm run collect
 npm run dev
 ```
 
-Then open `http://localhost:5173` in your browser.
+Run the following checks before publishing.
 
-## Updating Conference Data
+```sh
+npm test
+python3 -m unittest discover -s test
+npm run lint
+npm run build
+npm run check:feeds -- 14
+```
 
-Conference dates and CFP deadlines are hardcoded in `src/App.jsx` under `DEFAULT_CONFERENCES`. Update this array once per year with new dates, locations, and submission deadlines.
+The final command queries the two primary sources over the network. The other checks work offline after dependencies are installed.
 
 ## Author
 
-**Bin Chen**
-Assistant Professor, School of Future Media
-The University of Hong Kong
-[binchen19.github.io](https://binchen19.github.io/)
+[Bin Chen](https://binchen19.github.io/), School of Future Media, The University of Hong Kong
 
 ## License
 

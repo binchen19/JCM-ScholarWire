@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Daily metadata is kept on its own branch.
+archive.json
+archive.json.tmp
+__pycache__/
+
+# Local deployment review
+/REVIEW.md

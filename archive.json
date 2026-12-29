@@ -1,0 +1,4572 @@
+{
+ "version": 1,
+ "articles": [
+  {
+   "id": "10.1080/10584609.2026.2733320",
+   "doi": "10.1080/10584609.2026.2733320",
+   "publication_date": "2026-10-05",
+   "title": "Does the TikTok Feed Lean Right? Exposure to Political Content Among Non-Partisan Users in Germany",
+   "authors": [
+    "Jasper Tjaden",
+    "Johannes Wolfgram",
+    "Aaron Philipp",
+    "Sarah Weissmann",
+    "Licia Bobzien",
+    "Ulrich Kohler",
+    "Roland Verwiebe"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2733320",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-05"
+  },
+  {
+   "id": "10.1080/10584609.2026.2735922",
+   "doi": "10.1080/10584609.2026.2735922",
+   "publication_date": "2026-10-01",
+   "title": "When Populism? Consistent and Opportunistic Populist Communication in the 2022 Brazilian Presidential Elections",
+   "authors": [
+    "Gustavo Venturelli",
+    "Paolo Ricci",
+    "Guilherme Tiengo",
+    "Raphaela Martins Guedes Azevedo Velho"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2735922",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-01"
+  },
+  {
+   "id": "10.1080/10584609.2026.2745832",
+   "doi": "10.1080/10584609.2026.2745832",
+   "publication_date": "2026-10-11",
+   "title": "Who Verifies the Verifiers? AI, Local Knowledge Production, and Credibility in Tanzania’s 2025 Election",
+   "authors": [
+    "Gregory Gondwe"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2745832",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-11"
+  },
+  {
+   "id": "10.1080/10584609.2026.2745844",
+   "doi": "10.1080/10584609.2026.2745844",
+   "publication_date": "2026-10-08",
+   "title": "The Politics of the “Non-Political”: A Conceptual Review",
+   "authors": [
+    "Yufan Guo",
+    "Yibin Fan"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2745844",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-08"
+  },
+  {
+   "id": "10.1080/10584609.2026.2747085",
+   "doi": "10.1080/10584609.2026.2747085",
+   "publication_date": "2026-12-15",
+   "title": "Do Lifestyle Cues from Politicians Boost Voter Support?",
+   "authors": [
+    "Rasmus Gustafsson"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2747085",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-15"
+  },
+  {
+   "id": "10.1080/10584609.2026.2749531",
+   "doi": "10.1080/10584609.2026.2749531",
+   "publication_date": "2026-10-23",
+   "title": "Enhancing Democratic Listening in Online Discussions: The Role of Reaction Buttons, Discussion Moderation, and Large Language Models",
+   "authors": [
+    "Shota Gelovani",
+    "Philipp Müller",
+    "Hartmut Wessler",
+    "Hendrik Meyer",
+    "Louisa Pröschel",
+    "Anke Stoll",
+    "Marc Ziegele"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2749531",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-23"
+  },
+  {
+   "id": "10.1080/10584609.2026.2751953",
+   "doi": "10.1080/10584609.2026.2751953",
+   "publication_date": "2026-11-02",
+   "title": "Beyond Digital Access: Social Resilience to Political Misinformation in Rural Indonesia",
+   "authors": [
+    "Eko Bagus Sholihin",
+    "Yulion Zalpa",
+    "Wahyu Wulandari",
+    "Ainur Ropik",
+    "Ismail Alviano"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2751953",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-02"
+  },
+  {
+   "id": "10.1080/10584609.2026.2751954",
+   "doi": "10.1080/10584609.2026.2751954",
+   "publication_date": "2026-10-27",
+   "title": "The Effect of Broadcasting Parliamentary Proceedings on Legislative Disruption: Evidence from India",
+   "authors": [
+    "Ajit Phadnis",
+    "S. Sivanandham"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2751954",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-27"
+  },
+  {
+   "id": "10.1080/10584609.2026.2754162",
+   "doi": "10.1080/10584609.2026.2754162",
+   "publication_date": "2026-11-01",
+   "title": "The Effects of Target Characteristics on Public Support for Hate Speech Laws",
+   "authors": [
+    "Jesper Sommer Rasmussen"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2754162",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-01"
+  },
+  {
+   "id": "10.1080/10584609.2026.2754677",
+   "doi": "10.1080/10584609.2026.2754677",
+   "publication_date": "2026-11-15",
+   "title": "Correction",
+   "authors": [],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": true,
+   "url": "https://doi.org/10.1080/10584609.2026.2754677",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-15"
+  },
+  {
+   "id": "10.1080/10584609.2026.2757594",
+   "doi": "10.1080/10584609.2026.2757594",
+   "publication_date": "2026-11-09",
+   "title": "Morale in Political Campaigning: Are Political Candidates’ Moral Concerns Coherent with Their Campaign Rhetoric?",
+   "authors": [
+    "Corinna M. Oschatz",
+    "Frederic R. Hopp"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2757594",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-09"
+  },
+  {
+   "id": "10.1080/10584609.2026.2757595",
+   "doi": "10.1080/10584609.2026.2757595",
+   "publication_date": "2026-11-18",
+   "title": "When Attitude and Partisanship Collide: The Role of Cognitive Dissonance and Psychological Reactance on Pro-Attitudinal News Selection",
+   "authors": [
+    "Woojin Jung",
+    "Sunhae Sul",
+    "Hyo Jung Kim"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2757595",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-18"
+  },
+  {
+   "id": "10.1080/10584609.2026.2763436",
+   "doi": "10.1080/10584609.2026.2763436",
+   "publication_date": "2026-12-08",
+   "title": "A Taxonomy of Artificial Intelligence (AI) Systems: Classifying Functions, Approaches, Capabilities, and Explainability (FACE)",
+   "authors": [
+    "Timilehin Durotoye",
+    "Manuel Goyanes",
+    "Homero Gil de Zúñiga"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2763436",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-08"
+  },
+  {
+   "id": "10.1080/10584609.2026.2764439",
+   "doi": "10.1080/10584609.2026.2764439",
+   "publication_date": "2026-12-10",
+   "title": "Political Violence Against Women on X and Democratic Erosion: Mexico’s 2024 Presidential Election",
+   "authors": [
+    "Cárdenas-Arguedas S.",
+    "Hernandez-Gutiérrez J. C",
+    "Gorostiza-Cervino A."
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2764439",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-10"
+  },
+  {
+   "id": "10.1080/10584609.2026.2765992",
+   "doi": "10.1080/10584609.2026.2765992",
+   "publication_date": "2026-11-16",
+   "title": "Correction",
+   "authors": [],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": true,
+   "url": "https://doi.org/10.1080/10584609.2026.2765992",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-16"
+  },
+  {
+   "id": "10.1080/10584609.2026.2770499",
+   "doi": "10.1080/10584609.2026.2770499",
+   "publication_date": "2026-12-14",
+   "title": "“By Blood, Sweat, and Tears”: Exploring Economically Marginalized Black Women’s Political Information Seeking Habits",
+   "authors": [
+    "Chelsea Peterson-Salahuddin"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2770499",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-14"
+  },
+  {
+   "id": "10.1080/10584609.2026.2778477",
+   "doi": "10.1080/10584609.2026.2778477",
+   "publication_date": "2026-12-23",
+   "title": "Living Up to Your Reputation: What Voters Expect from Democracy-Eroding Politicians and Why It Matters",
+   "authors": [
+    "Kristian Frederiksen"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Political Communication",
+   "issn": "1058-4609,1091-7675",
+   "journalColor": "#a4453d",
+   "correction": false,
+   "url": "https://doi.org/10.1080/10584609.2026.2778477",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-23"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2685115",
+   "doi": "10.1080/1369118x.2026.2685115",
+   "publication_date": "2026-12-14",
+   "title": "The AirDrop trap: technology-facilitated sexual violence in the everyday lives of women",
+   "authors": [
+    "Tom Divon",
+    "Nicolette Little"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2685115",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-14"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2727555",
+   "doi": "10.1080/1369118x.2026.2727555",
+   "publication_date": "2026-10-04",
+   "title": "Claiming sociodigital futures? Knowledge practices and their consequences",
+   "authors": [
+    "Susan Halford",
+    "Kirsten F. Cater",
+    "Sabine Hauert",
+    "Rasheed Hussain",
+    "Dan McQuillan",
+    "Weiru Liu"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2727555",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-04"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2733513",
+   "doi": "10.1080/1369118x.2026.2733513",
+   "publication_date": "2026-10-04",
+   "title": "Whose voices and which effects? A scoping review of migration and social media effects",
+   "authors": [
+    "Aleksandra Lazić",
+    "Maryam Khaleghipour",
+    "Jörg Matthes"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2733513",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-04"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2736808",
+   "doi": "10.1080/1369118x.2026.2736808",
+   "publication_date": "2026-10-09",
+   "title": "From mobilization to diversion: a comparative study of wartime communication tactics of Ukrainian and Russian political elites on Telegram",
+   "authors": [
+    "Mykola Makhortykh",
+    "Aytalina Kulichkina",
+    "Kateryna Maikovska"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2736808",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-09"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2736814",
+   "doi": "10.1080/1369118x.2026.2736814",
+   "publication_date": "2026-10-16",
+   "title": "Navigating GenAI in the workplace: skills transformation &amp; tension",
+   "authors": [
+    "Simin Michelle Chen",
+    "Kate J. Cassidy"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2736814",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-16"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2737399",
+   "doi": "10.1080/1369118x.2026.2737399",
+   "publication_date": "2026-10-11",
+   "title": "Hearts for hating Activists: how far-right actors dominate polarized TikTok debates on climate protest",
+   "authors": [
+    "Hendrik Meyer"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2737399",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-11"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2737400",
+   "doi": "10.1080/1369118x.2026.2737400",
+   "publication_date": "2026-10-01",
+   "title": "From constituencies to audiences: lessons from Brazil about audience analytics in representative politics",
+   "authors": [
+    "André K. Rodarte"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2737400",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-01"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2738187",
+   "doi": "10.1080/1369118x.2026.2738187",
+   "title": "Militant democracy – by design: a response to Kreiss &amp; Neill",
+   "publication_date": "2026-10-19",
+   "authors": [
+    "Jennifer Forestal"
+   ],
+   "url": "https://doi.org/10.1080/1369118x.2026.2738187",
+   "open_access": true,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-19"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2740032",
+   "doi": "10.1080/1369118x.2026.2740032",
+   "publication_date": "2026-10-04",
+   "title": "From Facebook to front page: the influence of the Gilets Jaunes’ social media on local press language and framing",
+   "authors": [
+    "Davide Morselli",
+    "Maite Regina Beramendi",
+    "Olivier Fillieule"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2740032",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-04"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2740040",
+   "doi": "10.1080/1369118x.2026.2740040",
+   "publication_date": "2026-10-09",
+   "title": "Data benefits? Attitudes and aspirations of recipients towards social security administrative data sharing",
+   "authors": [
+    "Victoria Gorton",
+    "Morgan Currie"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2740040",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-09"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2740745",
+   "doi": "10.1080/1369118x.2026.2740745",
+   "publication_date": "2026-10-01",
+   "title": "Skewed toward uniformity? Investigating algorithmic stereotyping and amplification in AI-generated images",
+   "authors": [
+    "Daniela Mahl",
+    "Lars Guenther"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2740745",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-01"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2741393",
+   "doi": "10.1080/1369118x.2026.2741393",
+   "publication_date": "2026-10-07",
+   "title": "Young people and the data gaze: experiencing datafication in everyday life",
+   "authors": [
+    "Julia Coffey",
+    "Steven Threadgold"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2741393",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-07"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2743730",
+   "doi": "10.1080/1369118x.2026.2743730",
+   "publication_date": "2026-10-09",
+   "title": "Trust in algorithms biased appraisal and boosted affect in online dating",
+   "authors": [
+    "Junwen M. Hu",
+    "Yoo Jung Oh"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2743730",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-09"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2743936",
+   "doi": "10.1080/1369118x.2026.2743936",
+   "publication_date": "2026-10-12",
+   "title": "(In)congruent synergies? Discursive boundary-spanning between the Italian anti-gender galaxy and anti-trans groups",
+   "authors": [
+    "elena pavan",
+    "Aurora Perego",
+    "Matteo Scianna"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2743936",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-12"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2743973",
+   "doi": "10.1080/1369118x.2026.2743973",
+   "publication_date": "2026-10-21",
+   "title": "Calls to action and voter engagement on Facebook: a comparative study of eight European election campaigns",
+   "authors": [
+    "Anders Olof Larsson",
+    "Daniel Jackson",
+    "Márton Bene",
+    "Andreu Casero-Ripollés",
+    "Vicente Fenoll",
+    "Dren Gërguri",
+    "Jörg Haßler",
+    "Simon Kruschinski",
+    "Sara Machado",
+    "Alena Pospíšil Macková",
+    "Martina Edr Novotná"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2743973",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-21"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2750550",
+   "doi": "10.1080/1369118x.2026.2750550",
+   "publication_date": "2026-10-17",
+   "title": "Religious information repertoires in Switzerland’s hybrid information environment: asymmetric associations with trust and reputation",
+   "authors": [
+    "Rebekka Rieser",
+    "Mark Eisenegger"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2750550",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-17"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2750558",
+   "doi": "10.1080/1369118x.2026.2750558",
+   "title": "Platform governance and elections in an era of democratic erosion",
+   "publication_date": "2026-11-25",
+   "authors": [
+    "Chris Tenove",
+    "Heidi Tworek"
+   ],
+   "url": "https://doi.org/10.1080/1369118x.2026.2750558",
+   "open_access": true,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-25"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2750563",
+   "doi": "10.1080/1369118x.2026.2750563",
+   "publication_date": "2026-10-28",
+   "title": "Synthetic humanitarianism and algorithmic witnessing: generative AI and the politics of humanitarian representation",
+   "authors": [
+    "Marco Scalvini"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2750563",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-28"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2750566",
+   "doi": "10.1080/1369118x.2026.2750566",
+   "publication_date": "2026-10-29",
+   "title": "Participation in the smart city: disability and autonomous public transport in Singapore",
+   "authors": [
+    "Wenqi Tan",
+    "Shirley S. Ho"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2750566",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-29"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2750567",
+   "doi": "10.1080/1369118x.2026.2750567",
+   "publication_date": "2026-10-22",
+   "title": "How does young children’s digital resilience operate within and across homes and communities? A thematic analysis of parents and early years educators’ experiences",
+   "authors": [
+    "Simon P. Hammond",
+    "Jeanette D’Arcy",
+    "Laura Jennings-Tallant",
+    "Gray Prothero-Gibbs",
+    "Sandra M. El Gemayel",
+    "Harry T. Dyer"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2750567",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-22"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2750569",
+   "doi": "10.1080/1369118x.2026.2750569",
+   "publication_date": "2026-10-29",
+   "title": "The making of cloud computing: an antecedent of scalability",
+   "authors": [
+    "Devika Narayan"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2750569",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-29"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2751505",
+   "doi": "10.1080/1369118x.2026.2751505",
+   "publication_date": "2026-10-21",
+   "title": "Data visualisation as an ‘emotional repository’",
+   "authors": [
+    "Monika Frątczak"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2751505",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-21"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2751506",
+   "doi": "10.1080/1369118x.2026.2751506",
+   "publication_date": "2026-10-22",
+   "title": "Whose knowledge counts? Epistemic power in digital governance",
+   "authors": [
+    "Rohan Grover"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2751506",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-22"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2752104",
+   "doi": "10.1080/1369118x.2026.2752104",
+   "publication_date": "2026-10-22",
+   "title": "Black technofeminism as critique of biological essentialism in AI anthropomorphization",
+   "authors": [
+    "Melissa C. Brown"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2752104",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-22"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2752106",
+   "doi": "10.1080/1369118x.2026.2752106",
+   "publication_date": "2026-11-03",
+   "title": "‘Like going out at night without pepper spray’: responses to cyber-victimization among LGBTQIA+college students in the United States",
+   "authors": [
+    "Paul Bleakley",
+    "Megan Trafford",
+    "Maya Maayani"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2752106",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-03"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2752107",
+   "doi": "10.1080/1369118x.2026.2752107",
+   "publication_date": "2026-10-30",
+   "title": "Cue production and evaluative uptake: prompt framing and user judgments in AI-Mediated health communication",
+   "authors": [
+    "Zhan Xu",
+    "Hao Guo"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2752107",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-30"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2752108",
+   "doi": "10.1080/1369118x.2026.2752108",
+   "publication_date": "2026-10-29",
+   "title": "What counts as ‘good work’? Data-driven approaches and situated judgement in frontline eldercare",
+   "authors": [
+    "Mikaela Hellstrand",
+    "Jayanth Raghothama",
+    "Sebastiaan Meijer"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2752108",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-29"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2756274",
+   "doi": "10.1080/1369118x.2026.2756274",
+   "publication_date": "2026-11-13",
+   "title": "Digital maturity and digital rehabilitation in prisons: organizational conditions for inclusion and reintegration",
+   "authors": [
+    "Victoria Knight",
+    "Bianca Reisdorf",
+    "Steven Van De Steene"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2756274",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-13"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2760283",
+   "doi": "10.1080/1369118x.2026.2760283",
+   "publication_date": "2026-11-12",
+   "title": "Digital help and administration of older parents’ lives: the emergence of a fourth shift in Norwegian families",
+   "authors": [
+    "Aslaug Gotehus",
+    "Cathrine Egeland"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2760283",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-12"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2763553",
+   "doi": "10.1080/1369118x.2026.2763553",
+   "publication_date": "2026-11-17",
+   "title": "Into the Echoverse: the role of social media use in eschewing science and scientists",
+   "authors": [
+    "Ian Hawkins",
+    "Cameron D. Mackey",
+    "Sedona Chinn",
+    "Scott W. Campbell"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2763553",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-17"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2764538",
+   "doi": "10.1080/1369118x.2026.2764538",
+   "publication_date": "2026-12-08",
+   "title": "Correction",
+   "authors": [],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": true,
+   "url": "https://doi.org/10.1080/1369118x.2026.2764538",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-08"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2767605",
+   "doi": "10.1080/1369118x.2026.2767605",
+   "publication_date": "2026-12-15",
+   "title": "Cloud infrastructure, scalability, and scale-making",
+   "authors": [
+    "Devika Narayan",
+    "Jean-Christophe Plantin"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2767605",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-15"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2768419",
+   "doi": "10.1080/1369118x.2026.2768419",
+   "publication_date": "2026-12-01",
+   "title": "Legitimated bounded monitoring: privacy practices of mothers who use home CCTV cameras in urban China",
+   "authors": [
+    "Rachel Murphy"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2768419",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-01"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2768436",
+   "doi": "10.1080/1369118x.2026.2768436",
+   "publication_date": "2026-12-01",
+   "title": "AI can correct but cannot generate trust: epistemic authority and emotionalized communication in TikTok health misinformation corrections",
+   "authors": [
+    "Janine N. Blessing",
+    "Morgan Wack",
+    "Daniela Mahl"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2768436",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-01"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2770625",
+   "doi": "10.1080/1369118x.2026.2770625",
+   "publication_date": "2026-12-02",
+   "title": "The digital disability divide in Thailand: patterns of internet use and the digital convertibility gap",
+   "authors": [
+    "Prasongchai Setthasuravich",
+    "Kulacha Sirikhan",
+    "Jet Uy Buenconsejo",
+    "Grichawat Lowatcharin",
+    "Suthiwat Wetchakama",
+    "Hironori Kato"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2770625",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-02"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2772483",
+   "doi": "10.1080/1369118x.2026.2772483",
+   "publication_date": "2026-12-01",
+   "title": "Revealing the spirit of the city: ghost signs, dérive, digital curation, and the city as media archive",
+   "authors": [
+    "Tyson Mitman",
+    "Maisie Wilson"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2772483",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-01"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2772485",
+   "doi": "10.1080/1369118x.2026.2772485",
+   "publication_date": "2026-12-10",
+   "title": "Platforms or content? How social media shapes adolescents’ acceptance of discrimination",
+   "authors": [
+    "Lise-Lore Steeman",
+    "David De Coninck",
+    "Willem Joris",
+    "Leen d’Haenens"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2772485",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-10"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2774260",
+   "doi": "10.1080/1369118x.2026.2774260",
+   "publication_date": "2026-12-08",
+   "title": "‘If I can’t communicate with my family, I’m going to do it in my own way’: Contraband cell phones and alternative communication infrastructures in prison",
+   "authors": [
+    "Annika Pinch"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2774260",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-08"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2778292",
+   "doi": "10.1080/1369118x.2026.2778292",
+   "publication_date": "2026-12-16",
+   "title": "Correction",
+   "authors": [],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": true,
+   "url": "https://doi.org/10.1080/1369118x.2026.2778292",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-16"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2779114",
+   "doi": "10.1080/1369118x.2026.2779114",
+   "publication_date": "2026-12-15",
+   "title": "‘You have to piece together what the truth is’: how media skepticism shapes information consumption and verification online",
+   "authors": [
+    "Sang Jung Kim",
+    "Kathryn Biddle",
+    "Brian Ekdale"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2779114",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-15"
+  },
+  {
+   "id": "10.1080/1369118x.2026.2782690",
+   "doi": "10.1080/1369118x.2026.2782690",
+   "publication_date": "2026-12-21",
+   "title": "Digital storytelling as peacebuilding practice in polarised social media",
+   "authors": [
+    "Stefania Manca",
+    "Sara Torre"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Information, Communication & Society",
+   "issn": "1369-118X,1468-4462",
+   "journalColor": "#695183",
+   "correction": false,
+   "url": "https://doi.org/10.1080/1369118x.2026.2782690",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-21"
+  },
+  {
+   "id": "10.1080/21670811.2026.2739322",
+   "doi": "10.1080/21670811.2026.2739322",
+   "publication_date": "2026-10-07",
+   "title": "Does Immersive Journalism Erode News Objectivity? Effects of Immersion on Audience Emotional Engagement and Objectivity Perception",
+   "authors": [
+    "Qi Zhou",
+    "Zongya Li"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2739322",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-07"
+  },
+  {
+   "id": "10.1080/21670811.2026.2742982",
+   "doi": "10.1080/21670811.2026.2742982",
+   "publication_date": "2026-10-18",
+   "title": "OSINV vs. Core International Crimes: Practices and Professional Identities of Ukrainian Journalists, Investigators, and Researchers Investigating Atrocities",
+   "authors": [
+    "Johana Kotišová",
+    "Dariya Orlova"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2742982",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-18"
+  },
+  {
+   "id": "10.1080/21670811.2026.2743866",
+   "doi": "10.1080/21670811.2026.2743866",
+   "publication_date": "2026-10-09",
+   "title": "Between Journalism and Justice: Disciplinary Humility in Open-Source Investigations",
+   "authors": [
+    "Isabella Regan",
+    "Imar de Vries"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2743866",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-09"
+  },
+  {
+   "id": "10.1080/21670811.2026.2744347",
+   "doi": "10.1080/21670811.2026.2744347",
+   "publication_date": "2026-10-13",
+   "title": "From Institutionalized Data to Inconsistent Practices: The Dynamics of Datafied Employee Evaluation in Journalistic Work",
+   "authors": [
+    "Rasa Jämsen",
+    "Ward van Zoonen",
+    "Mikko Villi"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2744347",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-13"
+  },
+  {
+   "id": "10.1080/21670811.2026.2744877",
+   "doi": "10.1080/21670811.2026.2744877",
+   "publication_date": "2026-10-10",
+   "title": "From Grassroots Sleuthing to Global Uptake: Epistemic Legitimation of Open-Source Investigations in Journalism Through Mediazona’s War Casualty Project in Russia’s War on Ukraine",
+   "authors": [
+    "Volha Kananovich"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2744877",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-10"
+  },
+  {
+   "id": "10.1080/21670811.2026.2744880",
+   "doi": "10.1080/21670811.2026.2744880",
+   "publication_date": "2026-10-11",
+   "title": "Too Much or Not Enough? The Decline of the Iconic News Image and the Adaptive Challenges of Visual Digital Journalism",
+   "authors": [
+    "Ellie Macdonald"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2744880",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-11"
+  },
+  {
+   "id": "10.1080/21670811.2026.2746375",
+   "doi": "10.1080/21670811.2026.2746375",
+   "publication_date": "2026-10-13",
+   "title": "Negotiated Adaptability: How Peripheral Actors’ Perceptions of Generative Artificial Intelligence (GenAI) Shape Journalistic Practice",
+   "authors": [
+    "Kevin C. Mudavadi",
+    "Bingbing Zhang",
+    "Melissa Tully",
+    "Brian Ekdale",
+    "Jonas Nyabor",
+    "Nur Hossain",
+    "Shitemi Khamadi"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2746375",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-13"
+  },
+  {
+   "id": "10.1080/21670811.2026.2751081",
+   "doi": "10.1080/21670811.2026.2751081",
+   "publication_date": "2026-10-22",
+   "title": "Negotiating Infrastructural Integration: Cloud Services and the Evolution of News Website Ecosystems in France and the Netherlands",
+   "authors": [
+    "Agustin Ferrari Braun",
+    "Fernando van der Vlist",
+    "Thomas Poell"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2751081",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-22"
+  },
+  {
+   "id": "10.1080/21670811.2026.2751595",
+   "doi": "10.1080/21670811.2026.2751595",
+   "publication_date": "2026-10-22",
+   "title": "War, Feelings of Belonging, and News Diets: How Russia’s Full-Scale Invasion of Ukraine Did (Not) Change the News Repertoires of Russian Speakers in Germany",
+   "authors": [
+    "Anna Ryzhova",
+    "Eunike Piwoni",
+    "Florian Töpfl"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2751595",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-22"
+  },
+  {
+   "id": "10.1080/21670811.2026.2752405",
+   "doi": "10.1080/21670811.2026.2752405",
+   "publication_date": "2026-11-11",
+   "title": "AI for Democracy? How Public Service Media Around the World Use Artificial Intelligence to Produce Journalism",
+   "authors": [
+    "Kate Wright",
+    "Melissa Terras"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2752405",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-11"
+  },
+  {
+   "id": "10.1080/21670811.2026.2756296",
+   "doi": "10.1080/21670811.2026.2756296",
+   "publication_date": "2026-11-06",
+   "title": "News Frames and Online Political Hostility: Evidence from the 2022 South Korean Presidential Election",
+   "authors": [
+    "Hyo-sun Ryu",
+    "Jae Kook Lee"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2756296",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-06"
+  },
+  {
+   "id": "10.1080/21670811.2026.2757685",
+   "doi": "10.1080/21670811.2026.2757685",
+   "publication_date": "2026-11-03",
+   "title": "Building the Open-Source Investigation Tools of the Future: Why Collaboration is Key",
+   "authors": [
+    "Johanna Wild"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2757685",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-03"
+  },
+  {
+   "id": "10.1080/21670811.2026.2758791",
+   "doi": "10.1080/21670811.2026.2758791",
+   "publication_date": "2026-11-05",
+   "title": "Rethinking the Role of Journalism in the Open-Source Intelligence Ecosystem: Inside the Data Pipeline of Cross-Border Investigative Journalism Hubs",
+   "authors": [
+    "Lindita Camaj"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2758791",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-05"
+  },
+  {
+   "id": "10.1080/21670811.2026.2759220",
+   "doi": "10.1080/21670811.2026.2759220",
+   "publication_date": "2026-11-03",
+   "title": "Correction",
+   "authors": [],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": true,
+   "url": "https://doi.org/10.1080/21670811.2026.2759220",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-03"
+  },
+  {
+   "id": "10.1080/21670811.2026.2764682",
+   "doi": "10.1080/21670811.2026.2764682",
+   "publication_date": "2026-12-12",
+   "title": "When Journalism Disentangles: Spaces of Negotiation and Tipping Points in the Relationship Between News Organisations and Platform Companies",
+   "authors": [
+    "Sarah Anne Ganter",
+    "Karoline Andrea Ihlebæk",
+    "Annika Sehl"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2764682",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-12"
+  },
+  {
+   "id": "10.1080/21670811.2026.2765349",
+   "doi": "10.1080/21670811.2026.2765349",
+   "publication_date": "2026-12-13",
+   "title": "The Hidden Burden: An Examination of Emotional Labor and Post-Traumatic Stress Disorder (PTSD) Symptoms Among China’s Frontline Reporters",
+   "authors": [
+    "Lei Guo",
+    "Xueqing Li",
+    "Austin Ulmer",
+    "Penjani Banda"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2765349",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-13"
+  },
+  {
+   "id": "10.1080/21670811.2026.2767016",
+   "doi": "10.1080/21670811.2026.2767016",
+   "publication_date": "2026-11-27",
+   "title": "“Responsible AI,” Integrity, and the Foundations of Journalistic Trust",
+   "authors": [
+    "Gregory Gondwe"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2767016",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-27"
+  },
+  {
+   "id": "10.1080/21670811.2026.2767815",
+   "doi": "10.1080/21670811.2026.2767815",
+   "publication_date": "2026-11-27",
+   "title": "The Political Economy and Networked Politics of Fact-Checking in Ethiopia: Actors, Trends, and Modalities",
+   "authors": [
+    "Téwodros W. Workneh",
+    "Harrison J. LeJeune"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2767815",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-27"
+  },
+  {
+   "id": "10.1080/21670811.2026.2767823",
+   "doi": "10.1080/21670811.2026.2767823",
+   "publication_date": "2026-12-10",
+   "title": "Mapping the Periphery of Journalism: Belongingness, Role Orientations, and Perceived Autonomy in Europe",
+   "authors": [
+    "Andreas A. Riedl",
+    "Thomas Hanitzsch",
+    "Kenneth Andresen",
+    "Rosa Berganza",
+    "Anna von Garmissen",
+    "Folker Hanusch",
+    "Imke Henkel",
+    "Jan Fredrik Hovden",
+    "Wiebke Loosen",
+    "Alice Němcová Tejkalová",
+    "John O’Sullivan",
+    "Ramón Salaverría",
+    "Olivier Standaert",
+    "Neil Thurman",
+    "Jana Thys",
+    "Kateřina Turková"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2767823",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-10"
+  },
+  {
+   "id": "10.1080/21670811.2026.2768479",
+   "doi": "10.1080/21670811.2026.2768479",
+   "publication_date": "2026-11-29",
+   "title": "Open-Source Investigations in West African Journalism: Adoption, Adaptation and Epistemic Injustice",
+   "authors": [
+    "Jonas Nyabor",
+    "Brian Ekdale"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2768479",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-29"
+  },
+  {
+   "id": "10.1080/21670811.2026.2769334",
+   "doi": "10.1080/21670811.2026.2769334",
+   "publication_date": "2026-12-02",
+   "title": "Auditing Algorithmic Editorial Gatekeeping: Bias in AI News Selection",
+   "authors": [
+    "Jacob A. Long",
+    "Shamira McCray",
+    "Ertan Ağaoğlu",
+    "Chinwendu P. Akalonu",
+    "Jingyi Xiao"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2769334",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-02"
+  },
+  {
+   "id": "10.1080/21670811.2026.2772417",
+   "doi": "10.1080/21670811.2026.2772417",
+   "publication_date": "2026-12-03",
+   "title": "Credible by Design? The Effects of Transparency and Control Cues in a News Recommender System on users’ Perceptions of the News and of Their Epistemic Agency",
+   "authors": [
+    "Willem Buyens",
+    "Steve Paulussen",
+    "Michelle Kulig",
+    "Raphaël Tuor",
+    "Manuel Puppis",
+    "Hilde Van den Bulck"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2772417",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-03"
+  },
+  {
+   "id": "10.1080/21670811.2026.2780772",
+   "doi": "10.1080/21670811.2026.2780772",
+   "publication_date": "2026-12-22",
+   "title": "Cooling Visibility: Risk Management Through Visualization by Kazakhstani Investigative Journalists Under a Hybrid Political Regime",
+   "authors": [
+    "Shynggys Atay",
+    "Aigul Ramazan",
+    "Konyr Mukhatayeva",
+    "Aizhan Burkitbayeva",
+    "Olzhas Abdikhalyk"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Digital Journalism",
+   "issn": "2167-0811,2167-082X",
+   "journalColor": "#986421",
+   "correction": false,
+   "url": "https://doi.org/10.1080/21670811.2026.2780772",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-22"
+  },
+  {
+   "id": "10.1093/jcmc/zmag024",
+   "doi": "10.1093/jcmc/zmag024",
+   "publication_date": "2026-10-08",
+   "title": "The sequential replicant effect in interpersonal sincerity: evidence from AI-mediated apology and gratitude",
+   "authors": [
+    "Bolin Cao",
+    "Zhenming Li"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Computer-Mediated Communication",
+   "issn": "1083-6101",
+   "journalColor": "#2a6292",
+   "correction": false,
+   "url": "https://doi.org/10.1093/jcmc/zmag024",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-08"
+  },
+  {
+   "id": "10.1093/jcmc/zmag025",
+   "doi": "10.1093/jcmc/zmag025",
+   "publication_date": "2026-10-14",
+   "title": "The link between three smartphone school policies and students’ mental health: a growth trajectory approach",
+   "authors": [
+    "Lara Schreurs",
+    "Robyn Vanherle",
+    "Jana Vereecke",
+    "Lise-Marie Nassen",
+    "Laura Vandenbosch",
+    "Kathleen Beullens"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Computer-Mediated Communication",
+   "issn": "1083-6101",
+   "journalColor": "#2a6292",
+   "correction": false,
+   "url": "https://doi.org/10.1093/jcmc/zmag025",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-14"
+  },
+  {
+   "id": "10.1093/jcmc/zmag026",
+   "doi": "10.1093/jcmc/zmag026",
+   "publication_date": "2026-12-04",
+   "title": "Different perceptions, shared mechanisms: how AI literacy, risks and benefits may shape pathways to AI adoption across three continents",
+   "authors": [
+    "Ruoheng Liu",
+    "Jeff Niederdeppe",
+    "Yi-Hui Christine Huang"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Computer-Mediated Communication",
+   "issn": "1083-6101",
+   "journalColor": "#2a6292",
+   "correction": false,
+   "url": "https://doi.org/10.1093/jcmc/zmag026",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-04"
+  },
+  {
+   "id": "10.1093/jcmc/zmag027",
+   "doi": "10.1093/jcmc/zmag027",
+   "publication_date": "2026-12-22",
+   "title": "Development and validation of the Digital Agency Scale for Adolescents: a multidimensional measure of agentic social media use",
+   "authors": [
+    "Imran Khalid",
+    "Amber van der Wal",
+    "Eva A van Reijmersdal",
+    "Sindy R Sumter",
+    "Liza Keessen",
+    "Susanne E Baumgartner"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Computer-Mediated Communication",
+   "issn": "1083-6101",
+   "journalColor": "#2a6292",
+   "correction": false,
+   "url": "https://doi.org/10.1093/jcmc/zmag027",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-22"
+  },
+  {
+   "id": "10.1093/jcmc/zmag028",
+   "doi": "10.1093/jcmc/zmag028",
+   "publication_date": "2026-12-25",
+   "title": "It matters where you are: geolocation-based social identity salience shapes group interaction patterns on social media platforms",
+   "authors": [
+    "Wanjiang Jacob Zhang",
+    "Anfan Chen",
+    "Haixin Mu",
+    "Qiyue Zhang",
+    "Maggie Mengqing Zhang",
+    "Shuning Lu",
+    "Hai Liang"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Computer-Mediated Communication",
+   "issn": "1083-6101",
+   "journalColor": "#2a6292",
+   "correction": false,
+   "url": "https://doi.org/10.1093/jcmc/zmag028",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-25"
+  },
+  {
+   "id": "10.1093/joc/jqag017",
+   "doi": "10.1093/joc/jqag017",
+   "publication_date": "2026-10-16",
+   "title": "Academic freedom: defending a public good",
+   "authors": [
+    "Thomas Hanitzsch"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "url": "https://doi.org/10.1093/joc/jqag017",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-16"
+  },
+  {
+   "id": "10.1093/joc/jqag018",
+   "doi": "10.1093/joc/jqag018",
+   "title": "Inoculating against fatalistic beliefs: a comparative test of narrative and non-narrative strategies",
+   "publication_date": "2026-10-01",
+   "authors": [
+    "Minyi Chen",
+    "Hye Kyung Kim"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag018",
+   "open_access": false,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-01"
+  },
+  {
+   "id": "10.1093/joc/jqag019",
+   "doi": "10.1093/joc/jqag019",
+   "publication_date": "2026-11-28",
+   "title": "Pleading for journalism",
+   "authors": [
+    "John Nerone"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "url": "https://doi.org/10.1093/joc/jqag019",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-28"
+  },
+  {
+   "id": "10.1093/joc/jqag020",
+   "doi": "10.1093/joc/jqag020",
+   "title": "Positioning enjoyment and appreciation as key components of news use",
+   "publication_date": "2026-10-21",
+   "authors": [
+    "Jennifer Hoewe",
+    "Brett Sherrick",
+    "Diane Jackson",
+    "Sam Woodland"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag020",
+   "open_access": false,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-21"
+  },
+  {
+   "id": "10.1093/joc/jqag021",
+   "doi": "10.1093/joc/jqag021",
+   "title": "When it’s your own child: effects of media narratives on U.S. parents’ support for their LGBTQ+ teen",
+   "publication_date": "2026-10-24",
+   "authors": [
+    "Marie-Louise Mares",
+    "Y Anthony Chen"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag021",
+   "open_access": false,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-24"
+  },
+  {
+   "id": "10.1093/joc/jqag022",
+   "doi": "10.1093/joc/jqag022",
+   "title": "Intimacy with limits: how short-form video propaganda embraces platform norms, but not for leaders",
+   "publication_date": "2026-12-15",
+   "authors": [
+    "Matt DeButts",
+    "Yingdan Lu"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag022",
+   "open_access": false,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-15"
+  },
+  {
+   "id": "10.1093/joc/jqag023",
+   "doi": "10.1093/joc/jqag023",
+   "title": "The integrative theory of supportive network (re)structuring: a case study in the context of LGBTQ+ hate speech",
+   "publication_date": "2026-10-29",
+   "authors": [
+    "John P Crowley",
+    "Elizabeth A Hintz",
+    "Amanda Denes"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag023",
+   "open_access": false,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-29"
+  },
+  {
+   "id": "10.1093/joc/jqag024",
+   "doi": "10.1093/joc/jqag024",
+   "title": "Softening the spring: Sensitization of transient media effects through repeated exposure over time",
+   "publication_date": "2026-11-15",
+   "authors": [
+    "Yuqian Ni",
+    "Joshua Baldwin",
+    "Allan D Tate",
+    "Michael D Schmidt",
+    "Kyle Johnsen",
+    "Sun Joo (Grace) Ahn"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag024",
+   "open_access": false,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-15"
+  },
+  {
+   "id": "10.1093/joc/jqag025",
+   "doi": "10.1093/joc/jqag025",
+   "title": "Affective evaluation networks: charting the interdependence of affects toward identity groups in communication",
+   "publication_date": "2026-12-26",
+   "authors": [
+    "Jianing Li",
+    "Joshua M Scacco",
+    "Adam J Saffer",
+    "Ashley Muddiman"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag025",
+   "open_access": false,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-26"
+  },
+  {
+   "id": "10.1093/joc/jqag026",
+   "doi": "10.1093/joc/jqag026",
+   "title": "Do alternative media reinforce counterpublic orientations? Longitudinal evidence on hostile media perceptions and affective distancing",
+   "publication_date": "2026-12-26",
+   "authors": [
+    "Sarah Geber",
+    "Janine N Blessing"
+   ],
+   "url": "https://doi.org/10.1093/joc/jqag026",
+   "open_access": true,
+   "sources": [
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Journal of Communication",
+   "issn": "0021-9916,1460-2466",
+   "journalColor": "#496684",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-26"
+  },
+  {
+   "id": "10.1177/14614448241251790",
+   "doi": "10.1177/14614448241251790",
+   "publication_date": "2026-12-01",
+   "title": "Automating communication in the digital society: Editorial to the special issue",
+   "authors": [
+    "Christian Katzenbach",
+    "Christian Pentzold"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448241251790",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-01"
+  },
+  {
+   "id": "10.1177/14614448251391737",
+   "doi": "10.1177/14614448251391737",
+   "publication_date": "2026-11-26",
+   "title": "Mirror worlds and misogyny: A mixed-methods analysis of incel discourse across mainstream and alt-tech platforms",
+   "authors": [
+    "Karmvir Kaur Padda"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448251391737",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448251391738",
+   "doi": "10.1177/14614448251391738",
+   "publication_date": "2026-11-26",
+   "title": "The fringification of funding: Monetization strategies within the Italian anti-mainstream Telegramsphere",
+   "authors": [
+    "Giovanni Boccia Artieri",
+    "Stefano Brilli",
+    "Valeria Donato",
+    "Nicola Righetti",
+    "Elisabetta Zurovac"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448251391738",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448251405274",
+   "doi": "10.1177/14614448251405274",
+   "publication_date": "2026-11-26",
+   "title": "Conspirative nudge: Visual dynamics, far-right engagement, and alt-tech infrastructures on Telegram during Brazil’s 2022 election day",
+   "authors": [
+    "Elias Cunha Bitencourt",
+    "Paulo De Freitas Castro Fonseca",
+    "Eurico Oliveira Matos",
+    "Letícia Maria Costa da Nóbrega Cesarino",
+    "Leonardo Fernandes Nascimento"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448251405274",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448251405281",
+   "doi": "10.1177/14614448251405281",
+   "publication_date": "2026-11-26",
+   "title": "Ports of illiberalism: Cross-platform diffusion of far right, conspiratorial, and reactionary Rumble videos on Facebook",
+   "authors": [
+    "Fatima Gaw",
+    "Chloe Rose Mortenson",
+    "Hoda Fakhari",
+    "Rod Abhari",
+    "Inaya Fatima Hussain",
+    "Ayse Deniz Lokmanoglu",
+    "Erik C. Nisbet"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448251405281",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448261420827",
+   "doi": "10.1177/14614448261420827",
+   "publication_date": "2026-11-26",
+   "title": "Movement to mass-murder: Understanding online radicalisation in the alt-tech ecosystem through the ‘Passages’ of users from 4chan to 8chan",
+   "authors": [
+    "Paul Jackson"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261420827",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448261424263",
+   "doi": "10.1177/14614448261424263",
+   "publication_date": "2026-11-26",
+   "title": "Reappropriating the old platform: Nested alternative practices in Chinese alt-tech spaces",
+   "authors": [
+    "Luming Zhao",
+    "Xinyan Wang"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261424263",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448261441623",
+   "doi": "10.1177/14614448261441623",
+   "publication_date": "2026-11-26",
+   "title": "Politics after persuasion: Reactionary politics in feed-based media environments – a conversation",
+   "authors": [
+    "Alan Finlayson",
+    "Robert J. Topinka",
+    "Marc Tuters",
+    "Ευγενία Σιαπέρα"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261441623",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448261443291",
+   "doi": "10.1177/14614448261443291",
+   "publication_date": "2026-11-26",
+   "title": "Alt-tech everywhere: From fringe platforms to infrastructural condition",
+   "authors": [
+    "Marc Tuters",
+    "Ευγενία Σιαπέρα"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261443291",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448261468207",
+   "doi": "10.1177/14614448261468207",
+   "publication_date": "2026-11-26",
+   "title": "‘Are we going the way of screwtube?’: Alt-tech imaginaries, platform infrastructuralization, and Rumble use during the 2024 US presidential election",
+   "authors": [
+    "Anthony Kelly"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261468207",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448261471732",
+   "doi": "10.1177/14614448261471732",
+   "publication_date": "2026-11-30",
+   "title": "Doing media generations within and across European families: Towards “platformised generations”?",
+   "authors": [
+    "Veronika Kalmus",
+    "Signe Opermann",
+    "Oana Bengà",
+    "Victoria de Leon Born",
+    "Moisès Esteban‐Guitart",
+    "Noelia Hernández",
+    "Bogumila Mateja-Jaworska",
+    "Ionuț-Sergiu Mone",
+    "Maja Nordtug",
+    "Mariya Stoilova"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261471732",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-30"
+  },
+  {
+   "id": "10.1177/14614448261488694",
+   "doi": "10.1177/14614448261488694",
+   "publication_date": "2026-10-08",
+   "title": "Praise, rent, and the platform: Substack and the enclosure of blog culture",
+   "authors": [
+    "Will Riley"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261488694",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-08"
+  },
+  {
+   "id": "10.1177/14614448261488700",
+   "doi": "10.1177/14614448261488700",
+   "publication_date": "2026-10-15",
+   "title": "Stress and self-efficacy under artificial intelligence disruption: A mixed-methods study on the usage of artificial intelligence among Finnish workers",
+   "authors": [
+    "Atte Oksanen",
+    "Teo Keipi",
+    "Moona Heiskari",
+    "Iina Savolainen"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261488700",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-15"
+  },
+  {
+   "id": "10.1177/14614448261488701",
+   "doi": "10.1177/14614448261488701",
+   "publication_date": "2026-10-08",
+   "title": "Platformed affective withdrawal: Quiet quitting and the refusal of gendered emotional labour on TikTok",
+   "authors": [
+    "Aybüke KAPLAN"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261488701",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-08"
+  },
+  {
+   "id": "10.1177/14614448261492098",
+   "doi": "10.1177/14614448261492098",
+   "publication_date": "2026-10-20",
+   "title": "Guardians of the cyberverse: Dispositional, attitudinal, and autobiographical correlates of user engagement against misogynist digital hate",
+   "authors": [
+    "Rinat Meerson",
+    "Kevin Koban",
+    "Jörg Matthes"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261492098",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-20"
+  },
+  {
+   "id": "10.1177/14614448261493399",
+   "doi": "10.1177/14614448261493399",
+   "publication_date": "2026-10-22",
+   "title": "The managed sisterhood: Gendered labor and intimacy in Chinese fashion influencer industry",
+   "authors": [
+    "Qiheng Lin",
+    "Chenyu Dong"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261493399",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-22"
+  },
+  {
+   "id": "10.1177/14614448261493408",
+   "doi": "10.1177/14614448261493408",
+   "publication_date": "2026-11-01",
+   "title": "Fuck You, Pay Me: Payment apps, review platforms, and ambivalent resistance in the influencer industry",
+   "authors": [
+    "Sarah Edwards"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261493408",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-01"
+  },
+  {
+   "id": "10.1177/14614448261496596",
+   "doi": "10.1177/14614448261496596",
+   "publication_date": "2026-10-27",
+   "title": "Practicing love with algorithms: How online communities narrate and make sense of human–AI intimacy",
+   "authors": [
+    "Fanjue Liu",
+    "Haiyan Hao",
+    "Kun Xu"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261496596",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-27"
+  },
+  {
+   "id": "10.1177/14614448261498621",
+   "doi": "10.1177/14614448261498621",
+   "publication_date": "2026-11-01",
+   "title": "Paid, but not a partner: Monetization without standing in Facebook’s Performance Bonus Program",
+   "authors": [
+    "Rebecca C. Hains"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261498621",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-01"
+  },
+  {
+   "id": "10.1177/14614448261499076",
+   "doi": "10.1177/14614448261499076",
+   "publication_date": "2026-11-29",
+   "title": "The normalisation of family interveillance: Platformed location tracking in three-generation families in Norway and Spain",
+   "authors": [
+    "Kristinn Hegna",
+    "Raquel Miño-Puigcercós",
+    "Maja Nordtug",
+    "Judith Jacovkis",
+    "Victoria de Leon Born"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261499076",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-29"
+  },
+  {
+   "id": "10.1177/14614448261500512",
+   "doi": "10.1177/14614448261500512",
+   "publication_date": "2026-11-30",
+   "title": "Social STEM for girls, technical STEM for boys: Screen time and socio-contextual determinants of STEM aspirations",
+   "authors": [
+    "Michael J. Stern",
+    "Inyoung Shin",
+    "Keith N. Hampton"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261500512",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-30"
+  },
+  {
+   "id": "10.1177/14614448261500888",
+   "doi": "10.1177/14614448261500888",
+   "publication_date": "2026-11-11",
+   "title": "The science of beauty: Looksmaxxing, self-help, and genetic fatalism in women’s online spaces",
+   "authors": [
+    "Rachel Bergmann",
+    "Elizabeth Fetterolf"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261500888",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-11"
+  },
+  {
+   "id": "10.1177/14614448261500889",
+   "doi": "10.1177/14614448261500889",
+   "publication_date": "2026-11-01",
+   "title": "Ambivalence and antagonism: The intertwinement of gossiping and public shaming on social media",
+   "authors": [
+    "Hanna-Kaisa Lassila"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261500889",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-01"
+  },
+  {
+   "id": "10.1177/14614448261502556",
+   "doi": "10.1177/14614448261502556",
+   "publication_date": "2026-11-26",
+   "title": "Deplatforming health misinformers: How telegram is leveraged to foster collective identity and shared purpose in the alt-health community",
+   "authors": [
+    "Nilou Davoudi",
+    "Jaigris Hodson",
+    "Victoria O’Meara"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261502556",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/14614448261502566",
+   "doi": "10.1177/14614448261502566",
+   "publication_date": "2026-11-29",
+   "title": "Quantifying perceived toxicity in multimodal memes through crowdsourced paired comparisons",
+   "authors": [
+    "Ming-Hung Wang",
+    "Hsiu-Ling Chu",
+    "Jia-Ru Song",
+    "Wei‐Bin Lee"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261502566",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-29"
+  },
+  {
+   "id": "10.1177/14614448261509801",
+   "doi": "10.1177/14614448261509801",
+   "publication_date": "2026-12-01",
+   "title": "“It’s a battle to agree on something”: Doing family in the age of streaming platforms",
+   "authors": [
+    "Bogumila Mateja-Jaworska",
+    "Maja Nordtug",
+    "Iulia M. Domocus",
+    "Gustavo Herrera-Urízar",
+    "Johanne Lahlum Hortman",
+    "Flavia L. Medrea",
+    "Pablo Rivera-Vargas"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261509801",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-01"
+  },
+  {
+   "id": "10.1177/14614448261509887",
+   "doi": "10.1177/14614448261509887",
+   "publication_date": "2026-12-09",
+   "title": "Desiderata for theories of human–AI interaction in communication research",
+   "authors": [
+    "Nathan Walter",
+    "Jiyoung Lee",
+    "Jessica Zier",
+    "Gabriel Garlough-Shah",
+    "Bruce L Lambert"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261509887",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-09"
+  },
+  {
+   "id": "10.1177/14614448261510603",
+   "doi": "10.1177/14614448261510603",
+   "publication_date": "2026-12-08",
+   "title": "Metaphors of integrity work at Meta",
+   "authors": [
+    "Matías Valderrama"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261510603",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-08"
+  },
+  {
+   "id": "10.1177/14614448261510871",
+   "doi": "10.1177/14614448261510871",
+   "publication_date": "2026-12-16",
+   "title": "Understanding manosphere podcasts as an ecosystem: Structure and substantive content across mainstream and outcast platforms",
+   "authors": [
+    "Bruna Silveira de Oliveira",
+    "Rousiley C. M. Maia"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261510871",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-16"
+  },
+  {
+   "id": "10.1177/14614448261512638",
+   "doi": "10.1177/14614448261512638",
+   "publication_date": "2026-12-16",
+   "title": "Governing platform power: Interlocking directorates in the media network economy",
+   "authors": [
+    "Rodrigo Gómez",
+    "Benjamin J. Birkinbine",
+    "Carlos Pérez"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261512638",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-16"
+  },
+  {
+   "id": "10.1177/14614448261513087",
+   "doi": "10.1177/14614448261513087",
+   "publication_date": "2026-12-18",
+   "title": "Wired together or pulled apart? Parent–child digital dynamics of family life in Europe",
+   "authors": [
+    "Seffetullah Kuldas",
+    "Elisabeth Staksrud"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261513087",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-18"
+  },
+  {
+   "id": "10.1177/14614448261513088",
+   "doi": "10.1177/14614448261513088",
+   "publication_date": "2026-12-09",
+   "title": "Platforms that bind: The transformation of intimacy in three-generation European families",
+   "authors": [
+    "Mariya Stoilova",
+    "Paula Lozano‐Mulet",
+    "Sara Malo",
+    "Andra Siibak",
+    "Georgiana Susa-Erdogan"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261513088",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-09"
+  },
+  {
+   "id": "10.1177/14614448261513092",
+   "doi": "10.1177/14614448261513092",
+   "publication_date": "2026-12-18",
+   "title": "Facing Identity: The formation and performance of identity via Face-based Artificial Intelligence technologies",
+   "authors": [
+    "Wells Lucas Santo",
+    "Matthew Bui",
+    "Sarita Yardi Schoenebeck"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261513092",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-18"
+  },
+  {
+   "id": "10.1177/14614448261513478",
+   "doi": "10.1177/14614448261513478",
+   "publication_date": "2026-12-16",
+   "title": "Crowds and clouds: Protest drones as atmospheric media infrastructures",
+   "authors": [
+    "Keren Tsuriel",
+    "Anat Ben-David"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261513478",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-16"
+  },
+  {
+   "id": "10.1177/14614448261513493",
+   "doi": "10.1177/14614448261513493",
+   "publication_date": "2026-12-18",
+   "title": "Social media accounts as digital possessions: Understanding attachment amidst platform disruption",
+   "authors": [
+    "Zixuan (Melodie) Zhao",
+    "Ewa Masłowska",
+    "Mike Zhengyu Yao"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261513493",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-18"
+  },
+  {
+   "id": "10.1177/14614448261514956",
+   "doi": "10.1177/14614448261514956",
+   "publication_date": "2026-12-20",
+   "title": "‘I couldn’t show my scars without showing my scars’. On the etho-entrepreneurial labour of health and illness content creators",
+   "authors": [
+    "Stefania Vicari",
+    "Hannah Ditchfield",
+    "Yumeng Guo"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "url": "https://doi.org/10.1177/14614448261514956",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-20"
+  },
+  {
+   "id": "10.1177/14614448261517088",
+   "doi": "10.1177/14614448261517088",
+   "title": "Idols you cannot meet: Localized affect and uneven media access in Polish aidoru fandom",
+   "publication_date": "2026-12-26",
+   "authors": [
+    "Aleksandra Jaworowicz-Zimny",
+    "Nadia Bielecka"
+   ],
+   "url": "https://doi.org/10.1177/14614448261517088",
+   "open_access": true,
+   "sources": [
+    "OpenAlex"
+   ],
+   "dateSource": "OpenAlex",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-26"
+  },
+  {
+   "id": "10.1177/19401612261485027",
+   "doi": "10.1177/19401612261485027",
+   "publication_date": "2026-10-09",
+   "title": "Television Time and Electoral Success: Evidence From the Constitutional Convention Election in Chile in 2021",
+   "authors": [
+    "Roberto Munita-Morgan",
+    "Patricio Navia"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261485027",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-09"
+  },
+  {
+   "id": "10.1177/19401612261489041",
+   "doi": "10.1177/19401612261489041",
+   "publication_date": "2026-10-12",
+   "title": "How Personal Curation Shapes Political Engagement on Social Media? Examining The Politics of Personal Curation Model",
+   "authors": [
+    "Biying Wu-Ouyang"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261489041",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-12"
+  },
+  {
+   "id": "10.1177/19401612261491061",
+   "doi": "10.1177/19401612261491061",
+   "publication_date": "2026-10-27",
+   "title": "Deceit between Falsehood and Morality: Unpacking Audience Engagement with Disinformation",
+   "authors": [
+    "Sabina Mihelj",
+    "Stefan Janjić",
+    "Hanna Orsolya Vincze",
+    "Andreea Alina Mogoş"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261491061",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-27"
+  },
+  {
+   "id": "10.1177/19401612261494396",
+   "doi": "10.1177/19401612261494396",
+   "publication_date": "2026-11-20",
+   "title": "The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections",
+   "authors": [
+    "Simon Chauchard",
+    "Kiran Garimella"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261494396",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-20"
+  },
+  {
+   "id": "10.1177/19401612261495103",
+   "doi": "10.1177/19401612261495103",
+   "publication_date": "2026-11-05",
+   "title": "Scripts of Escalation and Restraint: State Messaging and Public Opinion in International Crises",
+   "authors": [
+    "Frances Yaping Wang"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261495103",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-05"
+  },
+  {
+   "id": "10.1177/19401612261501244",
+   "doi": "10.1177/19401612261501244",
+   "publication_date": "2026-11-01",
+   "title": "Book Review:\n                    The Backstage of Democracy: India’s Election Campaigns and the People Who Manage Them\n                    by Sharma, A. SharmaA. (2025). The Backstage of Democracy: India’s Election Campaigns and the People Who Manage Them. Cambridge University Press. 358 pp, $130 (Hardback). ISBN: 9781009423984.",
+   "authors": [
+    "Shahana Sheikh"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261501244",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-01"
+  },
+  {
+   "id": "10.1177/19401612261502925",
+   "doi": "10.1177/19401612261502925",
+   "publication_date": "2026-11-19",
+   "title": "When Elections End, Does Incivility? Examining Online Incivility Perceptions Across Four National Elections",
+   "authors": [
+    "Eliza Mitova",
+    "Laia Castro",
+    "Pamina Syed Ali",
+    "Michael Amsler",
+    "Yuan Zhang",
+    "Frank Esser"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261502925",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-19"
+  },
+  {
+   "id": "10.1177/19401612261503680",
+   "doi": "10.1177/19401612261503680",
+   "publication_date": "2026-11-18",
+   "title": "Contextualizing Platform Power: A Comparative Study of Newspaper–Portal Dependency in South Korea and Japan",
+   "authors": [
+    "Joo-Young Jung",
+    "Misook Lee",
+    "Mikko Villi",
+    "Akira Tanaka",
+    "Yong-Chan Kim",
+    "Kaori Hayashi",
+    "Nando Malmelin"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261503680",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-18"
+  },
+  {
+   "id": "10.1177/19401612261503699",
+   "doi": "10.1177/19401612261503699",
+   "publication_date": "2026-11-25",
+   "title": "The Promises and Limits of Solutions Journalism: How Controversy Conditions Effects on Emotions and Attitudes in Response to News About Climate Change",
+   "authors": [
+    "Adam Shehata",
+    "Kim Andersen",
+    "Mats Ekström",
+    "Emil Östlund"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261503699",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-25"
+  },
+  {
+   "id": "10.1177/19401612261505242",
+   "doi": "10.1177/19401612261505242",
+   "publication_date": "2026-11-18",
+   "title": "Disenchanting the Epistemic Authority and Inevitability of AI: An Analysis of Factcheckers’ Perspectives and Professional Guidelines",
+   "authors": [
+    "Regina Cazzamatta",
+    "Augusto Santos"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261505242",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-18"
+  },
+  {
+   "id": "10.1177/19401612261505959",
+   "doi": "10.1177/19401612261505959",
+   "publication_date": "2026-12-03",
+   "title": "Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media",
+   "authors": [
+    "Annett Heft",
+    "Juni Schindler",
+    "Kilian Buehling",
+    "Curd Knüpfer"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261505959",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-03"
+  },
+  {
+   "id": "10.1177/19401612261508639",
+   "doi": "10.1177/19401612261508639",
+   "publication_date": "2026-11-20",
+   "title": "Editorial Note for “Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media.”",
+   "authors": [
+    "Taberez Ahmed Neyazi"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261508639",
+   "open_access": false,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-20"
+  },
+  {
+   "id": "10.1177/19401612261511091",
+   "doi": "10.1177/19401612261511091",
+   "publication_date": "2026-12-08",
+   "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
+   "authors": [
+    "Anne Sofie Cornelius Nielsen",
+    "Max Grömping",
+    "Darren R. Halpin"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261511091",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-08"
+  },
+  {
+   "id": "10.1177/19401612261511098",
+   "doi": "10.1177/19401612261511098",
+   "publication_date": "2026-12-16",
+   "title": "Some Local Restrictions Apply: Local Media Availability and Voting Patterns in U.S. Midterm Elections",
+   "authors": [
+    "Abby Youran Qin",
+    "Wil M. Dubree",
+    "Michael W. Wagner"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261511098",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-16"
+  },
+  {
+   "id": "10.1177/19401612261512602",
+   "doi": "10.1177/19401612261512602",
+   "publication_date": "2026-12-14",
+   "title": "Book Review:\n                    Fighting Polarisation: Shared Communicative Spaces in Divided Democracies\n                    by George, Cherian GeorgeCherian. 2026. Fighting Polarisation: Shared Communicative Spaces in Divided Democracies. Polity Press, 225 pp. ISBN 9781509564552.",
+   "authors": [
+    "Pradip Ninan Thomas"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261512602",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-14"
+  },
+  {
+   "id": "10.1177/19401612261515502",
+   "doi": "10.1177/19401612261515502",
+   "publication_date": "2026-12-20",
+   "title": "Do Watchdogs Become Tame During Crises? Media Coverage of the German Government Across the Refugee Crisis, the COVID-19 Pandemic, and the War in Ukraine",
+   "authors": [
+    "Pablo Jost",
+    "Marcus Maurer"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "url": "https://doi.org/10.1177/19401612261515502",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-20"
+  },
+  {
+   "id": "10.1177/20563051261467816",
+   "doi": "10.1177/20563051261467816",
+   "publication_date": "2026-11-27",
+   "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+   "authors": [
+    "Chenyu Ni"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261467816",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-27"
+  },
+  {
+   "id": "10.1177/20563051261483376",
+   "doi": "10.1177/20563051261483376",
+   "publication_date": "2026-10-08",
+   "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+   "authors": [
+    "Mads Fuglsang Hove",
+    "Frederik Hjorth",
+    "Yevgeniy Golovchenko",
+    "Rebecca Adler-Nissen",
+    "Anja Bechmann",
+    "Arjen van Dalen",
+    "Sara B. Hobolt",
+    "Claes de Vreese"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261483376",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-08"
+  },
+  {
+   "id": "10.1177/20563051261487940",
+   "doi": "10.1177/20563051261487940",
+   "publication_date": "2026-10-13",
+   "title": "Webs of Ainu Mosir: Indigenous Creative Networks on YouTube",
+   "authors": [
+    "Xanat Vargas Meza",
+    "Takumi Yokoyama",
+    "Chieko Nishimura",
+    "Ryohei Nishida",
+    "Yoichi Ochiai"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261487940",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-13"
+  },
+  {
+   "id": "10.1177/20563051261488115",
+   "doi": "10.1177/20563051261488115",
+   "publication_date": "2026-10-17",
+   "title": "Social Media Platform Repertoires in Everyday Life: Measuring Social Media Use With Passive Metering",
+   "authors": [
+    "Moreno Mancosu",
+    "Mario Quaranta",
+    "Fabio Torreggiani"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261488115",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-17"
+  },
+  {
+   "id": "10.1177/20563051261489877",
+   "doi": "10.1177/20563051261489877",
+   "publication_date": "2026-10-13",
+   "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
+   "authors": [
+    "Amanda M. McLeroy",
+    "Tiera Tanksley"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261489877",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-13"
+  },
+  {
+   "id": "10.1177/20563051261490338",
+   "doi": "10.1177/20563051261490338",
+   "publication_date": "2026-10-15",
+   "title": "Automated Influence: How Social Bots Reshape Discursive Opportunities in Online Activism",
+   "authors": [
+    "Linda Li",
+    "Helen Margetts"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261490338",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-15"
+  },
+  {
+   "id": "10.1177/20563051261490645",
+   "doi": "10.1177/20563051261490645",
+   "publication_date": "2026-10-13",
+   "title": "Careful Dis/Connection: Bringing Digital (Inter)Dependent Relations Out From the Shadows of Autonomy",
+   "authors": [
+    "Sara Van Bruyssel"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261490645",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-13"
+  },
+  {
+   "id": "10.1177/20563051261495196",
+   "doi": "10.1177/20563051261495196",
+   "publication_date": "2026-10-25",
+   "title": "Do Experts Agree About Misinformation? Evidence From Three Annual Surveys",
+   "authors": [
+    "Sacha Altay",
+    "Sebastián Valenzuela",
+    "Philip N. Howard"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261495196",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-25"
+  },
+  {
+   "id": "10.1177/20563051261496376",
+   "doi": "10.1177/20563051261496376",
+   "publication_date": "2026-10-25",
+   "title": "Exploring the Predictors and Outcomes of Perceived Algorithm Responsiveness in Social Media Feeds: Combining Longitudinal and Computational Methods",
+   "authors": [
+    "Samuel Hardman Taylor",
+    "David M. Markowitz"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261496376",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-10-25"
+  },
+  {
+   "id": "10.1177/20563051261496968",
+   "doi": "10.1177/20563051261496968",
+   "publication_date": "2026-11-11",
+   "title": "Women Sustaining TikTok as Supplementary Information Infrastructure for Flexible Work Arrangements: Gendered Conditions, Community and Surveillance",
+   "authors": [
+    "Xuefei Li",
+    "Kiran Ijaz",
+    "Marta E. Cecchinato",
+    "Naseem Ahmadpour"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261496968",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-11"
+  },
+  {
+   "id": "10.1177/20563051261497545",
+   "doi": "10.1177/20563051261497545",
+   "publication_date": "2026-11-26",
+   "title": "Erratum to “Sharing the Alternative: The Role of Digital Platforms for Alternative News-Sharing Behavior”",
+   "authors": [],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": true,
+   "url": "https://doi.org/10.1177/20563051261497545",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/20563051261498067",
+   "doi": "10.1177/20563051261498067",
+   "publication_date": "2026-11-28",
+   "title": "Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe",
+   "authors": [
+    "Yifei Zhao",
+    "Bingrong Yu",
+    "Dan Liu"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261498067",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-28"
+  },
+  {
+   "id": "10.1177/20563051261501463",
+   "doi": "10.1177/20563051261501463",
+   "publication_date": "2026-11-02",
+   "title": "“I Share Your Sentiment”—A Longitudinal Study of Facebook Post Sentiment and Sharing",
+   "authors": [
+    "Anders Olof Larsson"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261501463",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-02"
+  },
+  {
+   "id": "10.1177/20563051261502615",
+   "doi": "10.1177/20563051261502615",
+   "publication_date": "2026-11-26",
+   "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
+   "authors": [
+    "Wenbo Zhao",
+    "Jingtai Tang"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261502615",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/20563051261502656",
+   "doi": "10.1177/20563051261502656",
+   "publication_date": "2026-11-11",
+   "title": "Fandom Rupture in the Movement Society: Reactive Collective Participation Through Affective Practices",
+   "authors": [
+    "Zhihong Li"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261502656",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-11"
+  },
+  {
+   "id": "10.1177/20563051261504498",
+   "doi": "10.1177/20563051261504498",
+   "publication_date": "2026-11-26",
+   "title": "Navigating Ecological Distress: A Multimodal Ethnography of #EcoAnxiety and #ClimateAnxiety on Instagram",
+   "authors": [
+    "Christian A. Palacios Haugestad"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261504498",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/20563051261505590",
+   "doi": "10.1177/20563051261505590",
+   "publication_date": "2026-11-24",
+   "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+   "authors": [
+    "Boyuan Huangfu"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261505590",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-24"
+  },
+  {
+   "id": "10.1177/20563051261508912",
+   "doi": "10.1177/20563051261508912",
+   "publication_date": "2026-11-26",
+   "title": "Virtual Reality Live-Streaming in China: Mandated Social Presence and Civilised Body",
+   "authors": [
+    "Xinyang Zhao",
+    "Pengfei Fu",
+    "Zhuyun Song",
+    "Xuefang Xie",
+    "Yitong Huang"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261508912",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-26"
+  },
+  {
+   "id": "10.1177/20563051261510450",
+   "doi": "10.1177/20563051261510450",
+   "publication_date": "2026-11-29",
+   "title": "Toxicity in Context: Community Toxicity, Partisan Identity, and Political Engagement on Reddit",
+   "authors": [
+    "Siyi Song",
+    "Zhengyi Liang",
+    "Ashwin Rajadesingan"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261510450",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-11-29"
+  },
+  {
+   "id": "10.1177/20563051261512536",
+   "doi": "10.1177/20563051261512536",
+   "publication_date": "2026-12-13",
+   "title": "Grief as Influence: Everyday Mundanities, Collective Vernacular, and Commercial Branding of Grief on TikTok",
+   "authors": [
+    "Himani Joshi",
+    "Nilou Davoudi"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261512536",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-13"
+  },
+  {
+   "id": "10.1177/20563051261512661",
+   "doi": "10.1177/20563051261512661",
+   "publication_date": "2026-12-15",
+   "title": "Curated Collectives of Conspiracism: The Co-Construction of (Paranoid) Misogyny in X’s “Incel Talk” Community",
+   "authors": [
+    "Piotr Marczyński",
+    "Mathilda Åkerlund"
+   ],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": false,
+   "url": "https://doi.org/10.1177/20563051261512661",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-15"
+  },
+  {
+   "id": "10.1177/20563051261515475",
+   "doi": "10.1177/20563051261515475",
+   "publication_date": "2026-12-02",
+   "title": "Corrigendum to “Institutionalized Sharenting: Industry Dynamics Shaping Children’s Visibility in Influencer Content”",
+   "authors": [],
+   "sources": [
+    "Publisher",
+    "OpenAlex",
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Social Media + Society",
+   "issn": "2056-3051",
+   "journalColor": "#346840",
+   "correction": true,
+   "url": "https://doi.org/10.1177/20563051261515475",
+   "open_access": true,
+   "firstSeen": "2026-12-29",
+   "observed": "2026-12-29T02:28:37.227Z",
+   "discovered": "2026-12-02"
+  }
+ ],
+ "health": {
+  "0021-9916,1460-2466": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 10,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 10,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 2,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  },
+  "1058-4609,1091-7675": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 17,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 17,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 17,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  },
+  "1940-1612,1940-1620": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 16,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 16,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 16,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  },
+  "2167-0811,2167-082X": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 23,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 23,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 23,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  },
+  "1461-4448,1461-7315": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 37,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": null,
+    "count": 0,
+    "error": "Timed out",
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 36,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  },
+  "1369-118X,1468-4462": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 41,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 41,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 39,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  },
+  "1083-6101": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 5,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 5,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 5,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  },
+  "2056-3051": {
+   "OpenAlex": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 22,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Crossref": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 22,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   },
+   "Publisher": {
+    "at": "2026-12-29T02:28:37.227Z",
+    "success": "2026-12-29T02:28:37.227Z",
+    "count": 22,
+    "error": null,
+    "from": "2026-10-01",
+    "to": "2026-12-29"
+   }
+  }
+ },
+ "updated": "2026-12-29T02:28:37.227Z"
+}

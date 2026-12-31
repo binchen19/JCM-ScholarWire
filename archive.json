@@ -128,7 +128,7 @@
    "url": "https://doi.org/10.1080/10584609.2026.2747085",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-15"
   },
   {
@@ -334,7 +334,7 @@
    "url": "https://doi.org/10.1080/10584609.2026.2763436",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-08"
   },
   {
@@ -360,7 +360,7 @@
    "url": "https://doi.org/10.1080/10584609.2026.2764439",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-10"
   },
   {
@@ -406,7 +406,7 @@
    "url": "https://doi.org/10.1080/10584609.2026.2770499",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-14"
   },
   {
@@ -430,7 +430,7 @@
    "url": "https://doi.org/10.1080/10584609.2026.2778477",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-23"
   },
   {
@@ -445,7 +445,9 @@
     "R. Kelly Garrett"
    ],
    "sources": [
-    "Crossref"
+    "Crossref",
+    "OpenAlex",
+    "Publisher"
    ],
    "dateSource": "Crossref",
    "journal": "Political Communication",
@@ -453,8 +455,10 @@
    "journalColor": "#a4453d",
    "correction": false,
    "firstSeen": "2026-12-30",
-   "observed": "2026-12-30T03:31:52.039Z",
-   "discovered": "2026-12-30"
+   "observed": "2026-12-31T03:42:24.343Z",
+   "discovered": "2026-12-30",
+   "url": "https://doi.org/10.1080/10584609.2026.2784763",
+   "open_access": true
   },
   {
    "id": "10.1080/1369118x.2026.2685115",
@@ -478,7 +482,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2685115",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-14"
   },
   {
@@ -1241,7 +1245,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2764538",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-08"
   },
   {
@@ -1266,7 +1270,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2767605",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-15"
   },
   {
@@ -1345,7 +1349,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2770625",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-02"
   },
   {
@@ -1354,8 +1358,7 @@
    "publication_date": "2026-12-01",
    "title": "Revealing the spirit of the city: ghost signs, dérive, digital curation, and the city as media archive",
    "authors": [
-    "Tyson Mitman",
-    "Maisie Wilson"
+    "Tyson Mitman Maisie Wilson a Dept. of Sociology and Criminology, York St. John University, York, UKb Dept. of Sociology, University of York, York, UKTyson Mitman an associate professor in Sociology and Criminology at York St John University. He studies how culture and space interact to produce each other. His research focuses on place-making, aesthetics, power, identity and representation. Much of his work has been about public aesthetics, graffiti culture, and craft beer culture. He's published two books on these topics, The Art of Defiance: Graffiti Culture in Philadelphia and Producing and Consuming the Craft Beer Movement, as well as numerous journal articles. His interests lie in how individuals use public space, how faded public ‘ghost signs’ can inform the social and commercial history and evolution of a space, and how people construct their subjectivities as well as how their interaction with space produces positionality and social and political discourse [email: t.mitman@yorksj.ac.uk].Maisie Wilson is a researcher and PhD student in Sociology at the University of York, funded by the White Rose Doctoral Training Partnership. She is a voluntary-sector practitioner in York and the LGBTQ+ Lead at Kyra Women’s Project. She is also a trustee of the York LGBT Forum and a director of York Together, focusing on community development, inclusion, and local governance. Her doctoral research explores how single-sex charities navigate inclusion for gender diverse people, using co-participatory methods and triangulation to examine policy, practice, and lived experience [email: maisie.wilson@york.ac.uk]."
    ],
    "sources": [
     "Crossref",
@@ -1370,7 +1373,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2772483",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-01"
   },
   {
@@ -1397,7 +1400,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2772485",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-10"
   },
   {
@@ -1421,7 +1424,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2774260",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-08"
   },
   {
@@ -1443,7 +1446,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2778292",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-16"
   },
   {
@@ -1469,7 +1472,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2779114",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-15"
   },
   {
@@ -1485,8 +1488,9 @@
     "Zoe Wei"
    ],
    "sources": [
-    "Publisher",
-    "Crossref"
+    "Crossref",
+    "OpenAlex",
+    "Publisher"
    ],
    "dateSource": "Crossref",
    "journal": "Information, Communication & Society",
@@ -1494,8 +1498,10 @@
    "journalColor": "#695183",
    "correction": false,
    "firstSeen": "2026-12-30",
-   "observed": "2026-12-30T03:31:52.039Z",
-   "discovered": "2026-12-30"
+   "observed": "2026-12-31T03:42:24.343Z",
+   "discovered": "2026-12-30",
+   "url": "https://doi.org/10.1080/1369118x.2026.2781263",
+   "open_access": true
   },
   {
    "id": "10.1080/1369118x.2026.2782690",
@@ -1519,7 +1525,7 @@
    "url": "https://doi.org/10.1080/1369118x.2026.2782690",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-21"
   },
   {
@@ -1896,7 +1902,7 @@
    "url": "https://doi.org/10.1080/21670811.2026.2764682",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-12"
   },
   {
@@ -1923,7 +1929,7 @@
    "url": "https://doi.org/10.1080/21670811.2026.2765349",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-13"
   },
   {
@@ -2011,7 +2017,7 @@
    "url": "https://doi.org/10.1080/21670811.2026.2767823",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-10"
   },
   {
@@ -2064,7 +2070,7 @@
    "url": "https://doi.org/10.1080/21670811.2026.2769334",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-02"
   },
   {
@@ -2093,7 +2099,7 @@
    "url": "https://doi.org/10.1080/21670811.2026.2772417",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-03"
   },
   {
@@ -2121,7 +2127,7 @@
    "url": "https://doi.org/10.1080/21670811.2026.2780772",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-22"
   },
   {
@@ -2201,7 +2207,7 @@
    "url": "https://doi.org/10.1093/jcmc/zmag026",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-04"
   },
   {
@@ -2230,7 +2236,7 @@
    "url": "https://doi.org/10.1093/jcmc/zmag027",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-22"
   },
   {
@@ -2260,7 +2266,7 @@
    "url": "https://doi.org/10.1093/jcmc/zmag028",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-25"
   },
   {
@@ -2406,7 +2412,7 @@
    "journalColor": "#496684",
    "correction": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-15"
   },
   {
@@ -2485,7 +2491,7 @@
    "journalColor": "#496684",
    "correction": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-26"
   },
   {
@@ -2509,7 +2515,7 @@
    "journalColor": "#496684",
    "correction": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-26"
   },
   {
@@ -3160,13 +3166,7 @@
    "publication_date": "2026-12-01",
    "title": "“It’s a battle to agree on something”: Doing family in the age of streaming platforms",
    "authors": [
-    "Bogumiła Mateja-Jaworska",
-    "Maja Nordtug",
-    "Iulia M. Bunea",
-    "Gustavo Herrera-Urízar",
-    "Johanne Lahlum-Hortman",
-    "Flavia L. Medrea",
-    "Pablo Rivera-Vargas"
+    "Bogumiła Mateja-Jaworska, Maja Nordtug, Iulia M. Bunea, Gustavo Herrera-Urízar, Johanne Lahlum-Hortman, Flavia L. Medrea, Pablo Rivera-Vargas"
    ],
    "sources": [
     "Crossref",
@@ -3181,7 +3181,7 @@
    "url": "https://doi.org/10.1177/14614448261509801",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-01"
   },
   {
@@ -3209,7 +3209,7 @@
    "url": "https://doi.org/10.1177/14614448261509887",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-09"
   },
   {
@@ -3233,7 +3233,7 @@
    "url": "https://doi.org/10.1177/14614448261510603",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-08"
   },
   {
@@ -3258,7 +3258,7 @@
    "url": "https://doi.org/10.1177/14614448261510871",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-16"
   },
   {
@@ -3284,7 +3284,7 @@
    "url": "https://doi.org/10.1177/14614448261512638",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-16"
   },
   {
@@ -3309,7 +3309,7 @@
    "url": "https://doi.org/10.1177/14614448261513087",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-18"
   },
   {
@@ -3337,7 +3337,7 @@
    "url": "https://doi.org/10.1177/14614448261513088",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-09"
   },
   {
@@ -3363,7 +3363,7 @@
    "url": "https://doi.org/10.1177/14614448261513092",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-18"
   },
   {
@@ -3388,7 +3388,7 @@
    "url": "https://doi.org/10.1177/14614448261513478",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-16"
   },
   {
@@ -3414,7 +3414,7 @@
    "url": "https://doi.org/10.1177/14614448261513493",
    "open_access": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-18"
   },
   {
@@ -3440,7 +3440,7 @@
    "url": "https://doi.org/10.1177/14614448261514956",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-20"
   },
   {
@@ -3465,8 +3465,28 @@
    "journalColor": "#a54a26",
    "correction": false,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-26"
+  },
+  {
+   "id": "10.1177/14614448261520979",
+   "doi": "10.1177/14614448261520979",
+   "title": "From downlink to cloud: A membrane heuristic for satellite ground station platformization",
+   "publication_date": "2026-12-29",
+   "authors": [
+    "Elizabeth Lishan Qin"
+   ],
+   "sources": [
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "New Media & Society",
+   "issn": "1461-4448,1461-7315",
+   "journalColor": "#a54a26",
+   "correction": false,
+   "firstSeen": "2026-12-31",
+   "observed": "2026-12-31T03:42:24.343Z",
+   "discovered": "2026-12-31"
   },
   {
    "id": "10.1177/19401612261485027",
@@ -3752,7 +3772,7 @@
    "url": "https://doi.org/10.1177/19401612261505959",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-03"
   },
   {
@@ -3802,7 +3822,7 @@
    "url": "https://doi.org/10.1177/19401612261511091",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-08"
   },
   {
@@ -3828,7 +3848,7 @@
    "url": "https://doi.org/10.1177/19401612261511098",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-16"
   },
   {
@@ -3852,7 +3872,7 @@
    "url": "https://doi.org/10.1177/19401612261512602",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-14"
   },
   {
@@ -3877,8 +3897,50 @@
    "url": "https://doi.org/10.1177/19401612261515502",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-20"
+  },
+  {
+   "id": "10.1177/19401612261516951",
+   "doi": "10.1177/19401612261516951",
+   "title": "Eruptive Versus Cool-Headed Voices: Explaining Anger-Driven Political Engagement on Social Media",
+   "publication_date": "2026-12-29",
+   "authors": [
+    "Márton Bene",
+    "Gabriella Szabó"
+   ],
+   "sources": [
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "firstSeen": "2026-12-31",
+   "observed": "2026-12-31T03:42:24.343Z",
+   "discovered": "2026-12-31"
+  },
+  {
+   "id": "10.1177/19401612261517021",
+   "doi": "10.1177/19401612261517021",
+   "title": "Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement",
+   "publication_date": "2026-12-29",
+   "authors": [
+    "Marco Lünich",
+    "Frank Marcinkowski"
+   ],
+   "sources": [
+    "Crossref"
+   ],
+   "dateSource": "Crossref",
+   "journal": "Intl Journal of Press/Politics",
+   "issn": "1940-1612,1940-1620",
+   "journalColor": "#167466",
+   "correction": false,
+   "firstSeen": "2026-12-31",
+   "observed": "2026-12-31T03:42:24.343Z",
+   "discovered": "2026-12-31"
   },
   {
    "id": "10.1177/20563051261467816",
@@ -4384,7 +4446,7 @@
    "url": "https://doi.org/10.1177/20563051261512536",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-13"
   },
   {
@@ -4409,7 +4471,7 @@
    "url": "https://doi.org/10.1177/20563051261512661",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-15"
   },
   {
@@ -4431,219 +4493,219 @@
    "url": "https://doi.org/10.1177/20563051261515475",
    "open_access": true,
    "firstSeen": "2026-12-29",
-   "observed": "2026-12-30T03:31:52.039Z",
+   "observed": "2026-12-31T03:42:24.343Z",
    "discovered": "2026-12-02"
   }
  ],
  "health": {
   "0021-9916,1460-2466": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 3,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 3,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 0,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   },
   "1058-4609,1091-7675": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 5,
-    "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
-   },
-   "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 6,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
+   },
+   "Crossref": {
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 6,
+    "error": null,
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 5,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 6,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   },
   "1940-1612,1940-1620": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 5,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 5,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 7,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 5,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   },
   "2167-0811,2167-082X": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 5,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 6,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 6,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   },
   "1461-4448,1461-7315": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 13,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 11,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 13,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 12,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 13,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 12,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   },
   "1369-118X,1468-4462": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 12,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 10,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 13,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 10,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
-    "count": 13,
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
+    "count": 11,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   },
   "1083-6101": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 0,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 3,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 3,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   },
   "2056-3051": {
    "OpenAlex": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 0,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Crossref": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 3,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    },
    "Publisher": {
-    "at": "2026-12-30T03:31:52.039Z",
-    "success": "2026-12-30T03:31:52.039Z",
+    "at": "2026-12-31T03:42:24.343Z",
+    "success": "2026-12-31T03:42:24.343Z",
     "count": 3,
     "error": null,
-    "from": "2026-12-01",
-    "to": "2026-12-30"
+    "from": "2026-12-02",
+    "to": "2026-12-31"
    }
   }
  },
- "updated": "2026-12-30T03:31:52.039Z"
+ "updated": "2026-12-31T03:42:24.343Z"
 }
